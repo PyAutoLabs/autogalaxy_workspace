@@ -1,4 +1,4 @@
-"""
+r"""
 __Log Likelihood Function: Multi Gaussian Expansion (Interferometer)__
 
 Read the [feature introduction](https://github.com/PyAutoLabs/autogalaxy_workspace/blob/main/notebooks/interferometer/features/multi_gaussian_expansion/start_here.ipynb) for the shared concepts and a guide to the examples.
