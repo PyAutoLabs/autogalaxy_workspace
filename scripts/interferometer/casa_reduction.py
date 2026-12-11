@@ -62,6 +62,10 @@ step (note, however, that different spws can have different number of channels)
 To return the visibilities and uv_wavelengths (in units of wavelengths, NOT meters - which is the way they are
 stored in the .ms) from each .ms directory that you created in the previous step use the following scripts (save
 them in a .fits format):
+
+Export `UVW` and the visibilities exactly as the measurement set stores them: do not negate `u` or `v` or conjugate
+the visibilities. PyAutoGalaxy uses the measurement-set sign convention and handles the sign of `v` itself, so the
+dirty images and models come out with north up and east to the left.
 """
 #
 # def getcol_wrapper(ms, table, colname):
