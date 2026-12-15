@@ -875,7 +875,7 @@
       "guides/units/flux.py",
       "guides/units/sky_orientation.py"
     ],
-    "notebook": null,
+    "notebook": "notebooks/guides/units/sky_orientation.ipynb",
     "path": "scripts/guides/units/sky_orientation.py",
     "summary": "A question we are asked a lot: \"Which way is north in my PyAutoGalaxy image, and which way does my galaxy model's angle point on the sky?\"",
     "title": "Units: Sky Orientation and WCS"
