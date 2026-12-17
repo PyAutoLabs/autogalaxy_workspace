@@ -192,7 +192,7 @@ Sometimes you want the rows exactly as they are stored, for example to keep an o
 This is how every load behaved before 2026.12.14.1. The loaded image's sky orientation is then unknown to
 PyAutoGalaxy.
 
-To make `native` the default for a whole project, add this line to your workspace's `config/generag.yaml` yourself
+To make `native` the default for a whole project, add this line to your workspace's `config/general.yaml` yourself
 (it is not there by default):
 
     fits:
