@@ -90,8 +90,12 @@ label:
     m: m
     # Plot label used for the mass parameter.
     mass: M
+    # Plot label used for the mass_ap parameter.
+    mass_ap: m_{\rm ap}
     # Plot label used for the mass_at_200 parameter.
     mass_at_200: M_{\rm 200}
+    # Plot label used for the mass_offset parameter.
+    mass_offset: \delta_{\rm ap}
     # Plot label used for the mass_ratio parameter.
     mass_ratio: M_{\rm ratio}
     # Plot label used for the mass_to_light_gradient parameter.
@@ -144,6 +148,8 @@ label:
     sky_scale: \sigma_{\rm 0}
     # Plot label used for the slope parameter.
     slope: \gamma
+    # Plot label used for the theta_ap parameter.
+    theta_ap: \theta_{\rm ap}
     # Plot label used for the truncation_radius parameter.
     truncation_radius: R_{\rm t}
     # Plot label used for the weight_floor parameter.
@@ -260,10 +266,14 @@ label_format:
     m: '{:.1f}'
     # Python format string used for mass in result summaries.
     mass: '{:.4e}'
+    # Python format string used for mass_ap in result summaries.
+    mass_ap: '{:.4f}'
     # Python format string used for mass_at_200 in result summaries.
     mass_at_200: '{:.4e}'
     # Python format string used for mass_at_truncation_radius in result summaries.
     mass_at_truncation_radius: '{:.4e}'
+    # Python format string used for mass_offset in result summaries.
+    mass_offset: '{:.4f}'
     # Python format string used for mass_ratio in result summaries.
     mass_ratio: '{:.4f}'
     # Python format string used for mass_to_light_gradient in result summaries.
@@ -318,6 +328,8 @@ label_format:
     sky_scale: '{:.4f}'
     # Python format string used for slope in result summaries.
     slope: '{:.4f}'
+    # Python format string used for theta_ap in result summaries.
+    theta_ap: '{:.4f}'
     # Python format string used for truncation_radius in result summaries.
     truncation_radius: '{:.4f}'
     # Python format string used for weight_floor in result summaries.
