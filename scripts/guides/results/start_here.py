@@ -545,7 +545,7 @@ Below, is an example of how to convert the effective radius of the galaxy from a
 """
 galaxies = result.max_log_likelihood_galaxies
 
-cosmology = ag.cosmo.Planck15()
+cosmology = ag.cosmo.Planck18()
 
 galaxy = galaxies[0]
 galaxy_kpc_per_arcsec = cosmology.kpc_per_arcsec_from(redshift=galaxy.redshift)
