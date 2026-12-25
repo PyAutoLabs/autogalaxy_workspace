@@ -52,10 +52,10 @@ perform certain calculations.
 
 By assuming redshifts for galaxies we can convert their quantities from arcseconds to kiloparsecs.
 
-Below, we compute the effective radii of the galaxy in kiloparsecs. To do this, we assume a cosmology (internally
-this uses the AstroPy Cosmology module) which allows us to compute the conversion factor `kpc_per_arcsec`.
+Below, we compute the effective radii of the galaxy in kiloparsecs. To do this, we assume a cosmology, `Planck18`,
+which allows us to compute the conversion factor `kpc_per_arcsec`.
 """
-cosmology = ag.cosmo.Planck15()
+cosmology = ag.cosmo.Planck18()
 
 kpc_per_arcsec = cosmology.kpc_per_arcsec_from(redshift=galaxy.redshift)
 effective_radius_kpc = galaxy.bulge.effective_radius * kpc_per_arcsec
